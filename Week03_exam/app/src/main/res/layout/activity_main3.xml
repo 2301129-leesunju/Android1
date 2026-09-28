@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main3"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:gravity="center_vertical"
+        android:paddingStart="10dp"
+        android:text="온도 변환기"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        android:background="#7200FF" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="30dp"
+        android:paddingStart="8dp"
+        android:gravity="center_vertical"
+        android:text="섭씨 온도를 입력하세요."
+        android:textSize="11sp"
+        android:textColor="#777777" />
+
+    <EditText
+        android:id="@+id/editCelsius"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:hint="섭씨 온도를 입력하세요"
+        android:inputType="numberDecimal|numberSigned"
+        android:singleLine="true"
+        android:textSize="12sp" />
+
+    <Button
+        android:id="@+id/btnToFahrenheit"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:text="화씨온도 계산"
+        android:textSize="11sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#7200FF" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="30dp"
+        android:paddingStart="8dp"
+        android:gravity="center_vertical"
+        android:text="화씨 온도를 입력하세요."
+        android:textSize="11sp"
+        android:textColor="#777777" />
+
+    <EditText
+        android:id="@+id/editFahrenheit"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:hint="화씨 온도를 입력하세요"
+        android:inputType="numberDecimal|numberSigned"
+        android:singleLine="true"
+        android:textSize="12sp" />
+
+    <Button
+        android:id="@+id/btnToCelsius"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:text="섭씨온도 계산"
+        android:textSize="11sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#7200FF" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="30dp"
+        android:paddingStart="8dp"
+        android:gravity="center_vertical"
+        android:text="결과"
+        android:textSize="11sp"
+        android:textColor="#777777" />
+
+    <TextView
+        android:id="@+id/txtResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="8dp"
+        android:paddingTop="2dp"
+        android:paddingEnd="8dp"
+        android:text=""
+        android:textSize="11sp"
+        android:textColor="#777777" />
+
+</LinearLayout>
