@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main5"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="30dp"
+        android:gravity="center_vertical"
+        android:paddingStart="8dp"
+        android:text="View"
+        android:textColor="#FFFFFF"
+        android:textSize="12sp"
+        android:background="#222222" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="30dp"
+        android:paddingStart="8dp"
+        android:gravity="center_vertical"
+        android:text="당신의 취미는?"
+        android:textSize="11sp"
+        android:textColor="#777777" />
+
+    <CheckBox
+        android:id="@+id/checkReading"
+        android:layout_width="wrap_content"
+        android:layout_height="30dp"
+        android:layout_marginStart="15dp"
+        android:text="독서"
+        android:textSize="11sp" />
+
+    <CheckBox
+        android:id="@+id/checkTravel"
+        android:layout_width="wrap_content"
+        android:layout_height="30dp"
+        android:layout_marginStart="15dp"
+        android:text="여행"
+        android:textSize="11sp" />
+
+    <CheckBox
+        android:id="@+id/checkGame"
+        android:layout_width="wrap_content"
+        android:layout_height="30dp"
+        android:layout_marginStart="15dp"
+        android:text="게임"
+        android:textSize="11sp" />
+
+    <Button
+        android:id="@+id/btnSelect"
+        android:layout_width="140dp"
+        android:layout_height="40dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="5dp"
+        android:text="선택하기"
+        android:textSize="10sp"
+        android:textColor="#555555"
+        android:backgroundTint="#D6D6D6"
+        />
+
+    <TextView
+        android:id="@+id/txtResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_marginTop="5dp"
+        android:text=""
+        android:textSize="11sp"
+        android:textColor="#777777" />
+
+</LinearLayout>
